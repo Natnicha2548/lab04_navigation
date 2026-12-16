@@ -74,7 +74,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       // AppBar แสดงชื่อแล็บและรหัสนักศึกษา
       appBar: AppBar(
-        title: const Text('Lab L4 · [ID]'),
+        title: const Text('Lab L4 · 67103556'),
       ),
       // แสดงรายการ task ทั้งหมดใน ListView
       body: ListView(

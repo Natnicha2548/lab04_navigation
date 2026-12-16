@@ -68,7 +68,7 @@ class _DetailScreenState extends State<DetailScreen> {
     final t = widget.task;
     return Scaffold(
       // AppBar แสดงชื่อ task และรหัสนักศึกษาตามกติกาทุกหน้าจอ
-      appBar: AppBar(title: Text('${t.title} · [ID]')),
+      appBar: AppBar(title: Text('${t.title} · 67103556')),
       body: Center(
         // ปุ่มสำหรับยืนยันว่า task นี้ทำเสร็จแล้ว
         child: FilledButton(
